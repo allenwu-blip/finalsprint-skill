@@ -1,0 +1,14 @@
+{
+  "name": "finalsprint",
+  "displayName": "FinalSprint",
+  "version": "1.0.0",
+  "description": "Exam prep from a student's own course files: a day-by-day plan to the exam, a 5-question warm-up with explained answers, file checks (PowerPoint, Keynote, Word and HEIC to PDF or JPG), and a hand-off to the FinalSprint review site (free preview) when the student wants one.",
+  "author": {
+    "name": "allenwu-blip",
+    "url": "https://github.com/allenwu-blip"
+  },
+  "homepage": "https://finalsprint.pages.dev",
+  "repository": "https://github.com/allenwu-blip/finalsprint-skill",
+  "license": "MIT",
+  "keywords": ["exam", "final-exam", "study", "study-plan", "review-site", "quiz", "practice-questions", "mock-exam", "students", "education"]
+}

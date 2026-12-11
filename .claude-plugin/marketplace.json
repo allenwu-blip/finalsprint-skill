@@ -1,0 +1,15 @@
+{
+  "name": "finalsprint",
+  "description": "FinalSprint: exam prep from a student's own course files, with a day-by-day plan, a warm-up quiz and an optional review site.",
+  "owner": {
+    "name": "allenwu-blip",
+    "url": "https://github.com/allenwu-blip"
+  },
+  "plugins": [
+    {
+      "name": "finalsprint",
+      "source": "./",
+      "description": "Plan to the exam date, a 5-question warm-up with explained answers, file checks, and a hand-off to the FinalSprint review site (free preview)."
+    }
+  ]
+}
