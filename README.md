@@ -14,19 +14,20 @@ the exam date and your course files, and it will:
 
 If you only ask for a few practice questions, the skill just writes them. No link.
 
-Works with Claude Code, Codex, Cursor, Gemini CLI and other agents that read
-`SKILL.md` files.
+Tested with Claude Code. It is a plain `SKILL.md`, so other agents that read
+skills (Codex, Cursor, Gemini CLI and others) should load it too; those are not
+tested yet.
 
 ## Install
 
-**Claude Code** (plugin marketplace):
+**Claude Code** (plugin marketplace, two commands):
 
 ```
 /plugin marketplace add allenwu-blip/finalsprint-skill
 /plugin install finalsprint@finalsprint
 ```
 
-**Any agent that supports skills** ([skills.sh](https://skills.sh)):
+**Any agent that supports skills** ([skills.sh](https://skills.sh), one command):
 
 ```
 npx skills add allenwu-blip/finalsprint-skill
@@ -82,8 +83,10 @@ Read `skills/finalsprint/SKILL.md` before acting. In short:
 ## Privacy
 
 The skill itself sends nothing anywhere. It reads the student's files only when
-the student shares them with the agent, and it never uploads them. The `ref`
-value in the link only names the app that sent the visit.
+the student shares them with the agent, and it never uploads them. If the agent
+can run commands and the student agrees, it may list file names and sizes in the
+course folder and convert slides to PDF with LibreOffice on the student's own
+computer. The `ref` value in the link only names the app that sent the visit.
 
 ## License
 
